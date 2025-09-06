@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout android:orientation="vertical" android:padding="22dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <TextView style="@style/ScreenTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Acerca de"/>
+
+        <TextView style="@style/ResultText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Estudiante: Herrada Cedron Angel Fabian\nCódigo: 71746838\nCurso: Desarrollo de Aplicaciones Móviles\nSección: 74240\nDocente: Ing. José A. Castro"/>
+
+    </LinearLayout>
+</ScrollView>

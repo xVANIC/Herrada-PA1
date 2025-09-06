@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Herrada_PA1</string>
+    <string name="binario_a_decimal_title">Binario a Decimal</string>
+    <string name="binary_input_hint">Ingresa un número binario</string>
+    <string name="convertir_button_text">Convertir</string>
+</resources>

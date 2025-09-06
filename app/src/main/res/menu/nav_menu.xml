@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_acerca" android:title="Acerca de"/>
+    <item android:id="@+id/nav_triangulo" android:title="Área de Triángulo (Herón)"/>
+    <item android:id="@+id/nav_random6" android:title="Número Aleatorio (6 cifras)"/>
+    <item android:id="@+id/nav_bin_dec" android:title="Binario → Decimal"/>
+    <item android:id="@+id/nav_hex_bin" android:title="Hexadecimal → Binario"/>
+</menu>
